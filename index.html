@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International School | Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <section id="loginScreen" class="login-screen">
+    <form id="loginForm" class="login-card">
+      <div class="brand-mark">IS</div>
+      <p class="eyebrow">INTERNATIONAL SCHOOL</p>
+      <h1>Admin Portal</h1>
+      <p class="muted">Sign in to manage your school website.</p>
+      <label for="username">Username</label>
+      <input id="username" autocomplete="username" required placeholder="Enter username">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" required placeholder="Enter password">
+      <button class="primary full" type="submit">Sign in</button>
+      <p id="loginError" class="error" aria-live="polite"></p>
+      <small>Demo login: <b>admin</b> / <b>admin123</b></small>
+    </form>
+  </section>
+
+  <div id="app" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-brand"><div class="brand-mark small">IS</div><div><b>International</b><small>School Admin</small></div></div>
+      <nav>
+        <button class="nav-link active" data-view="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-link" data-view="events"><span>◷</span> Events</button>
+        <button class="nav-link" data-view="notices"><span>▤</span> Notices</button>
+        <button class="nav-link" data-view="gallery"><span>▧</span> Gallery</button>
+        <button class="nav-link" data-view="admissions"><span>♙</span> Admissions</button>
+        <button class="nav-link" data-view="messages"><span>✉</span> Contact Messages</button>
+        <button class="nav-link" data-view="settings"><span>⚙</span> Website Settings</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span> Admin workspace <button id="logoutBtn" class="logout">Log out ↗</button></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button>
+        <div><p class="eyebrow">SCHOOL WEBSITE MANAGEMENT</p><h2 id="pageTitle">Dashboard</h2></div>
+        <div class="admin-chip"><div class="avatar">A</div><div><b>Administrator</b><small>Website Admin</small></div></div>
+      </header>
+
+      <section id="dashboardView" class="view">
+        <div class="welcome"><div><p class="eyebrow">OVERVIEW</p><h1>Welcome back, Admin 👋</h1><p>Here’s what’s happening on your school website.</p></div><span id="todayDate"></span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon blue">◷</span><p>Total Events</p><strong id="eventCount">0</strong><small>Published and upcoming</small></article>
+          <article class="stat-card"><span class="stat-icon orange">▤</span><p>Active Notices</p><strong id="noticeCount">0</strong><small>School announcements</small></article>
+          <article class="stat-card"><span class="stat-icon green">▧</span><p>Gallery Items</p><strong id="galleryCount">0</strong><small>Photos and memories</small></article>
+          <article class="stat-card"><span class="stat-icon purple">✉</span><p>New Messages</p><strong id="messageCount">0</strong><small>Contact enquiries</small></article>
+        </div>
+        <div class="dashboard-grid">
+          <article class="panel"><div class="panel-heading"><div><h3>Upcoming Events</h3><p>Recently added school activities</p></div><button class="text-btn" data-go="events">Manage events →</button></div><div id="dashboardEvents" class="compact-list"></div></article>
+          <article class="panel quick-panel"><h3>Quick Actions</h3><p>Common website tasks</p><button class="quick-action" data-go="events"><span>＋</span><div><b>Add a new event</b><small>Create a school activity</small></div><i>→</i></button><button class="quick-action" data-go="notices"><span>＋</span><div><b>Publish a notice</b><small>Share an announcement</small></div><i>→</i></button><button class="quick-action" data-go="gallery"><span>＋</span><div><b>Update gallery</b><small>Add a photo to the gallery</small></div><i>→</i></button></article>
+        </div>
+        <p class="storage-note">Demo mode: records are saved in this browser using local storage. Connect a backend/database before using this panel for a live school website.</p>
+      </section>
+
+      <section id="eventsView" class="view hidden">
+        <div class="section-intro"><div><h1>Manage Events</h1><p>Add, edit, publish or remove school events.</p></div><button class="primary" id="addEventBtn">＋ Add Event</button></div>
+        <div class="toolbar"><input id="eventSearch" placeholder="Search events..." aria-label="Search events"><select id="eventFilter"><option value="all">All events</option><option value="Published">Published</option><option value="Draft">Draft</option></select></div>
+        <div id="eventsList" class="record-list"></div>
+      </section>
+
+      <section id="noticesView" class="view hidden">
+        <div class="section-intro"><div><h1>Notice Board</h1><p>Publish important announcements for students and parents.</p></div><button class="primary" id="addNoticeBtn">＋ Add Notice</button></div>
+        <div id="noticesList" class="record-list"></div>
+      </section>
+
+      <section id="galleryView" class="view hidden">
+        <div class="section-intro"><div><h1>School Gallery</h1><p>Manage photos displayed in the school website gallery.</p></div><button class="primary" id="addGalleryBtn">＋ Add Photo</button></div>
+        <div id="galleryList" class="gallery-grid"></div>
+      </section>
+
+      <section id="admissionsView" class="view hidden">
+        <div class="section-intro"><div><h1>Admission Enquiries</h1><p>Review and update prospective student enquiries.</p></div></div>
+        <div class="toolbar"><input id="admissionSearch" placeholder="Search student or parent..."></div>
+        <div id="admissionsList" class="record-list"></div>
+        <p class="storage-note">Connect your public admission form to a secure backend/API to receive real submissions here.</p>
+      </section>
+
+      <section id="messagesView" class="view hidden">
+        <div class="section-intro"><div><h1>Contact Messages</h1><p>View and manage messages submitted through Contact Us.</p></div></div>
+        <div id="messagesList" class="record-list"></div>
+      </section>
+
+      <section id="settingsView" class="view hidden">
+        <div class="section-intro"><div><h1>Website Settings</h1><p>Update basic school information shown across your website.</p></div></div>
+        <form id="settingsForm" class="panel settings-form">
+          <div class="form-grid">
+            <div class="field"><label>School name</label><input name="schoolName" required></div>
+            <div class="field"><label>Contact email</label><input name="email" type="email"></div>
+            <div class="field"><label>Phone number</label><input name="phone"></div>
+            <div class="field"><label>School address</label><input name="address"></div>
+            <div class="field full-span"><label>Homepage tagline</label><textarea name="tagline" rows="3"></textarea></div>
+          </div>
+          <button class="primary" type="submit">Save Settings</button><span id="settingsSaved" class="success"></span>
+        </form>
+        <article class="panel danger-zone"><h3>Demo data</h3><p>Clear the sample events, notices and gallery items saved in this browser.</p><button id="resetBtn" class="danger">Reset demo content</button></article>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="recordDialog" class="modal">
+    <form id="recordForm" method="dialog">
+      <div class="modal-heading"><div><p class="eyebrow" id="modalEyebrow">CONTENT</p><h2 id="modalTitle">Add Event</h2></div><button type="button" class="close-btn" id="closeModal">×</button></div>
+      <input type="hidden" id="recordId">
+      <div id="eventFields" class="form-grid">
+        <div class="field full-span"><label for="recordTitle">Event title *</label><input id="recordTitle" required maxlength="100"></div>
+        <div class="field"><label for="recordDate">Date *</label><input id="recordDate" type="date" required></div>
+        <div class="field"><label for="recordTime">Time</label><input id="recordTime" type="time"></div>
+        <div class="field"><label for="recordLocation">Location</label><input id="recordLocation" placeholder="School auditorium"></div>
+        <div class="field"><label for="recordStatus">Status</label><select id="recordStatus"><option>Published</option><option>Draft</option></select></div>
+        <div class="field full-span"><label for="recordDescription">Description</label><textarea id="recordDescription" rows="4"></textarea></div>
+      </div>
+      <div id="noticeFields" class="form-grid hidden">
+        <div class="field full-span"><label for="noticeTitle">Notice title *</label><input id="noticeTitle" maxlength="100"></div>
+        <div class="field"><label for="noticeDate">Date *</label><input id="noticeDate" type="date"></div>
+        <div class="field"><label for="noticeStatus">Status</label><select id="noticeStatus"><option>Published</option><option>Draft</option></select></div>
+        <div class="field full-span"><label for="noticeBody">Notice details *</label><textarea id="noticeBody" rows="5"></textarea></div>
+      </div>
+      <div id="galleryFields" class="form-grid hidden">
+        <div class="field full-span"><label for="photoTitle">Photo title *</label><input id="photoTitle" maxlength="100"></div>
+        <div class="field full-span"><label for="photoUrl">Image URL *</label><input id="photoUrl" type="url" placeholder="https://example.com/photo.jpg"><small>Use an image URL. For local images, use a relative path such as images/gallery/photo.jpg.</small></div>
+        <div class="field full-span"><label for="photoCategory">Category</label><select id="photoCategory"><option>Campus</option><option>Events</option><option>Sports</option><option>Activities</option></select></div>
+      </div>
+      <div class="modal-actions"><button type="button" class="secondary" id="cancelModal">Cancel</button><button type="submit" class="primary">Save</button></div>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
