@@ -1,0 +1,570 @@
+
+/* =====================================
+   ADMISSION PAGE - MAIN CSS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #222;
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   HERO BANNER
+===================================== */
+
+.admission-hero {
+    width: 100%;
+    min-height: 450px;
+
+    background-image:
+        linear-gradient(
+            rgba(4, 24, 48, 0.30),
+            rgba(4, 24, 48, 0.30)
+        ),
+        url("../images/admission-banner.jpg");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 50px 20px;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 900px;
+    color: #ffffff;
+}
+
+.hero-content span {
+    display: block;
+    color: #ffbd22;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 56px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    text-shadow: 2px 3px 8px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+    text-shadow: 1px 2px 6px rgba(0,0,0,0.5);
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #ffbd22;
+    color: #092653;
+
+    padding: 15px 32px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.20);
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+    background: #ffffff;
+    color: #ed3838;
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   COMMON SECTION HEADING
+===================================== */
+
+.small-title {
+    display: block;
+    color: #ed3838;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+
+/* =====================================
+   INTRODUCTION SECTION
+===================================== */
+
+.admission-intro {
+    max-width: 950px;
+    margin: 70px auto 65px;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.admission-intro h2 {
+    color: #092653;
+    font-size: 36px;
+    margin: 18px 0;
+}
+
+.admission-intro p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   WHY CHOOSE US SECTION
+===================================== */
+
+.why-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    gap: 55px;
+    padding: 65px 8%;
+
+    background: #f7f9fd;
+}
+
+.why-image img {
+    width: 100%;
+    height: 430px;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.why-content h2 {
+    color: #092653;
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.why-content > p {
+    color: #666666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.benefit {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    margin-bottom: 22px;
+}
+
+.benefit span {
+    min-width: 48px;
+    height: 48px;
+
+    background: #092653;
+    color: #ffbd22;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.benefit h3 {
+    color: #092653;
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.benefit p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   ADMISSION PROCESS
+===================================== */
+
+.process-section {
+    padding: 75px 7%;
+    background: #ffffff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: #092653;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #777777;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.process-card {
+    background: #f7f9fd;
+    padding: 35px 22px;
+
+    text-align: center;
+    border-radius: 12px;
+
+    border-bottom: 4px solid #ffbd22;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+
+    transition: 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.process-number {
+    width: 60px;
+    height: 60px;
+
+    background: #092653;
+    color: #ffbd22;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+
+    margin: 0 auto 22px;
+}
+
+.process-card h3 {
+    color: #092653;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   DOCUMENTS SECTION
+===================================== */
+
+.documents-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    gap: 50px;
+    padding: 75px 8%;
+
+    background: #f7f9fd;
+}
+
+.documents-content h2 {
+    color: #092653;
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 18px 0 25px;
+}
+
+.documents-content ul {
+    list-style: none;
+}
+
+.documents-content li {
+    color: #555555;
+    font-size: 15px;
+
+    padding: 14px 15px;
+    margin-bottom: 10px;
+
+    background: #ffffff;
+    border-radius: 7px;
+
+    border-left: 4px solid #ed3838;
+}
+
+.documents-content li::before {
+    content: "✓";
+    color: #ed3838;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+.documents-image img {
+    width: 100%;
+    height: 410px;
+
+    display: block;
+    object-fit: cover;
+
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+
+/* =====================================
+   ENQUIRY FORM
+===================================== */
+
+.enquiry-section {
+    padding: 75px 7%;
+    background: #ffffff;
+}
+
+.enquiry-form {
+    max-width: 850px;
+    margin: auto;
+
+    background: #f7f9fd;
+    padding: 40px;
+
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #092653;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+
+    border: 1px solid #d5dce8;
+    border-radius: 7px;
+
+    outline: none;
+    font-size: 14px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #092653;
+    box-shadow: 0 0 5px rgba(9,38,83,0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    background: #ed3838;
+    color: #ffffff;
+
+    padding: 15px 35px;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #092653;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   BOTTOM BANNER
+===================================== */
+
+.admission-bottom {
+    background: #092653;
+    padding: 60px 20px;
+
+    text-align: center;
+    color: #ffffff;
+}
+
+.admission-bottom h2 {
+    font-size: 32px;
+    color: #ffbd22;
+    margin-bottom: 15px;
+}
+
+.admission-bottom p {
+    color: #eeeeee;
+    font-size: 16px;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.admission-bottom a {
+    display: inline-block;
+
+    background: #ed3838;
+    color: #ffffff;
+
+    text-decoration: none;
+    padding: 13px 30px;
+
+    border-radius: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.admission-bottom a:hover {
+    background: #ffbd22;
+    color: #092653;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-section,
+    .documents-section {
+        gap: 30px;
+        padding: 50px 5%;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .admission-hero {
+        min-height: 350px;
+        padding: 35px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-content span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .why-section,
+    .documents-section {
+        grid-template-columns: 1fr;
+    }
+
+    .why-image img,
+    .documents-image img {
+        height: 300px;
+    }
+
+    .admission-intro h2,
+    .why-content h2,
+    .documents-content h2,
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .enquiry-form {
+        padding: 25px 18px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .admission-bottom h2 {
+        font-size: 25px;
+    }
+
+}

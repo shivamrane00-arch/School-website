@@ -1,0 +1,380 @@
+
+/* ===================================
+   ABOUT PAGE - INTERNATIONAL SCHOOL
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+
+/* ===================================
+   HERO SECTION
+=================================== */
+
+.about-hero {
+    width: 100%;
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #092653;
+}
+
+.about-hero img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1;
+    filter: none;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 25px;
+    max-width: 850px;
+}
+
+.about-hero-content h1 {
+    color: white;
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    text-shadow: 2px 3px 6px #222;
+}
+
+.about-hero-content p {
+    color: white;
+    font-size: 19px;
+    line-height: 1.6;
+    text-shadow: 2px 2px 5px #222;
+}
+
+
+/* ===================================
+   ABOUT SCHOOL SECTION
+=================================== */
+
+.about-school {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 85px 8%;
+    background: #ffffff;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h4 {
+    color: #ed3838;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-text h2 {
+    color: #092653;
+    font-size: 35px;
+    line-height: 1.35;
+    margin-bottom: 22px;
+}
+
+.about-text p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.about-btn {
+    display: inline-block;
+    background: #ed3838;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #092653;
+    transform: translateY(-3px);
+}
+
+
+/* ===================================
+   VISION AND MISSION SECTION
+=================================== */
+
+.vision-section {
+    padding: 75px 8%;
+    background: #f3f6fb;
+    text-align: center;
+}
+
+.vision-heading h4 {
+    color: #ed3838;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.vision-heading h2 {
+    color: #092653;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.vision-heading p {
+    color: #666666;
+    font-size: 16px;
+}
+
+.vision-cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.vision-card {
+    flex: 1;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.vision-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+}
+
+.vision-icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.vision-card h3 {
+    color: #092653;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.vision-card p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ===================================
+   FACILITIES SECTION
+=================================== */
+
+.about-facilities {
+    padding: 80px 8%;
+    text-align: center;
+    background: white;
+}
+
+.facilities-heading h4 {
+    color: #ed3838;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.facilities-heading h2 {
+    color: #092653;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.facilities-heading p {
+    color: #666666;
+    font-size: 16px;
+}
+
+.facility-images {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.facility-box {
+    flex: 1;
+    background: #f4f7fc;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.09);
+    transition: 0.3s;
+}
+
+.facility-box:hover {
+    transform: translateY(-7px);
+}
+
+.facility-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    opacity: 1;
+    filter: none;
+}
+
+.facility-box h3 {
+    color: #092653;
+    font-size: 21px;
+    padding: 20px 12px 10px;
+}
+
+.facility-box p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 15px 22px;
+}
+
+
+/* ===================================
+   ADMISSION SECTION
+=================================== */
+
+.about-admission {
+    background: #092653;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.about-admission h2 {
+    color: white;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.about-admission p {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.about-admission a {
+    display: inline-block;
+    background: #ed3838;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-admission a:hover {
+    background: #ffbd22;
+    color: #092653;
+}
+
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+@media (max-width: 900px) {
+
+    .about-school {
+        flex-direction: column;
+        padding: 55px 6%;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .vision-cards,
+    .facility-images {
+        flex-wrap: wrap;
+    }
+
+    .vision-card,
+    .facility-box {
+        min-width: 45%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        height: 280px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .about-hero-content p {
+        font-size: 15px;
+    }
+
+    .about-text h2 {
+        font-size: 27px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .vision-heading h2,
+    .facilities-heading h2 {
+        font-size: 28px;
+    }
+
+    .vision-cards,
+    .facility-images {
+        flex-direction: column;
+    }
+
+    .vision-card,
+    .facility-box {
+        width: 100%;
+    }
+
+    .about-admission h2 {
+        font-size: 26px;
+    }
+
+}

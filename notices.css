@@ -1,0 +1,414 @@
+
+/* =====================================
+   NOTICES PAGE CSS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #222222;
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.notice-hero {
+    width: 100%;
+    min-height: 400px;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 25, 55, 0.12),
+            rgba(5, 25, 55, 0.12)
+        ),
+        url("../images/notices-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.notice-hero-content {
+    max-width: 900px;
+    width: 100%;
+    color: #ffffff;
+}
+
+.notice-hero-content span {
+    display: block;
+    color: #ffbd22;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+
+    text-shadow: 1px 2px 4px rgba(0,0,0,0.6);
+}
+
+.notice-hero-content h1 {
+    color: #ffffff;
+    font-size: 58px;
+    font-weight: bold;
+    margin-bottom: 20px;
+
+    text-shadow: 2px 3px 8px rgba(0,0,0,0.55);
+}
+
+.notice-hero-content p {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.6;
+
+    text-shadow: 1px 2px 5px rgba(0,0,0,0.65);
+}
+
+
+/* =====================================
+   INTRODUCTION SECTION
+===================================== */
+
+.small-title {
+    display: block;
+    color: #ed3838;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.notice-intro {
+    max-width: 900px;
+    margin: 65px auto 55px;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.notice-intro h2 {
+    color: #092653;
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+.notice-intro p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   NOTICE BOARD SECTION
+===================================== */
+
+.notice-section {
+    background: #f4f7fc;
+    padding: 65px 7% 80px;
+}
+
+.notice-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.notice-heading h2 {
+    color: #092653;
+    font-size: 34px;
+    margin: 15px 0 10px;
+}
+
+.notice-heading p {
+    color: #777777;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   NOTICE GRID
+===================================== */
+
+.notice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.notice-card {
+    display: flex;
+    gap: 22px;
+    align-items: flex-start;
+
+    background: #ffffff;
+    padding: 28px;
+
+    border-radius: 12px;
+    border-left: 5px solid #ffbd22;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+
+    transition: 0.3s ease;
+}
+
+.notice-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+
+/* DATE BOX */
+
+.notice-date {
+    min-width: 75px;
+    height: 85px;
+
+    background: #092653;
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 9px;
+}
+
+.notice-date span {
+    font-size: 29px;
+    font-weight: bold;
+    color: #ffbd22;
+}
+
+.notice-date small {
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+
+/* NOTICE DETAILS */
+
+.notice-details {
+    flex: 1;
+}
+
+.notice-category {
+    display: inline-block;
+
+    background: #fff0e9;
+    color: #ed3838;
+
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
+}
+
+.notice-category.exam {
+    background: #e9f0ff;
+    color: #2857a4;
+}
+
+.notice-category.holiday {
+    background: #e8f8ee;
+    color: #168449;
+}
+
+.notice-category.event-tag {
+    background: #fff4d9;
+    color: #a36b00;
+}
+
+.notice-category.admission-tag {
+    background: #f1eaff;
+    color: #7041a5;
+}
+
+.notice-category.meeting {
+    background: #e5f7f8;
+    color: #167a83;
+}
+
+.notice-details h3 {
+    color: #092653;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.notice-details p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    display: inline-block;
+    color: #ed3838;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.read-more:hover {
+    color: #092653;
+    padding-left: 5px;
+}
+
+
+/* =====================================
+   BOTTOM BANNER
+===================================== */
+
+.notice-banner {
+    min-height: 300px;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 25, 55, 0.30),
+            rgba(5, 25, 55, 0.30)
+        ),
+        url("../images/notices-school.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.notice-banner-content {
+    max-width: 750px;
+    color: #ffffff;
+}
+
+.notice-banner-content span {
+    color: #ffbd22;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+
+    text-shadow: 1px 2px 4px rgba(0,0,0,0.6);
+}
+
+.notice-banner-content h2 {
+    color: #ffffff;
+    font-size: 34px;
+    margin: 18px 0;
+
+    text-shadow: 2px 3px 6px rgba(0,0,0,0.5);
+}
+
+.notice-banner-content p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.notice-banner-content a {
+    display: inline-block;
+
+    background: #ffbd22;
+    color: #092653;
+
+    padding: 13px 28px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.notice-banner-content a:hover {
+    background: #ffffff;
+    color: #ed3838;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .notice-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .notice-hero {
+        min-height: 320px;
+        padding: 35px 15px;
+    }
+
+    .notice-hero-content h1 {
+        font-size: 38px;
+    }
+
+    .notice-hero-content p {
+        font-size: 16px;
+    }
+
+    .notice-hero-content span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .notice-intro h2,
+    .notice-heading h2,
+    .notice-banner-content h2 {
+        font-size: 27px;
+    }
+
+    .notice-section {
+        padding: 45px 5%;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .notice-card {
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .notice-date {
+        width: 75px;
+    }
+
+    .notice-hero-content h1 {
+        font-size: 32px;
+    }
+
+}

@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #333;
+}
+
+/* PAGE BANNER */
+
+.details-banner {
+    min-height: 280px;
+    background:
+        linear-gradient(rgba(5,25,55,0.35), rgba(5,25,55,0.35)),
+        url("../images/notices-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.details-banner span {
+    color: #ffbd22;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.details-banner h1 {
+    color: white;
+    font-size: 48px;
+    margin: 15px 0;
+    text-shadow: 2px 3px 7px rgba(0,0,0,0.5);
+}
+
+.details-banner p {
+    color: white;
+    font-size: 17px;
+}
+
+/* DETAILS CONTAINER */
+
+.details-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.back-link {
+    margin-bottom: 25px;
+}
+
+.back-link a,
+.back-bottom a {
+    color: #ed3838;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link a:hover,
+.back-bottom a:hover {
+    color: #092653;
+}
+
+/* NOTICE CARDS */
+
+.detail-card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #ffbd22;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    scroll-margin-top: 110px;
+}
+
+.detail-card:target {
+    border-left-color: #ed3838;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.detail-date {
+    display: inline-block;
+    color: #ed3838;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.detail-card h2 {
+    color: #092653;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.detail-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+.detail-card strong {
+    color: #092653;
+}
+
+.apply-link {
+    display: inline-block;
+    margin-top: 12px;
+    background: #ffbd22;
+    color: #092653;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.apply-link:hover {
+    background: #ed3838;
+    color: white;
+}
+
+.back-bottom {
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .details-banner {
+        min-height: 230px;
+    }
+
+    .details-banner h1 {
+        font-size: 35px;
+    }
+
+    .detail-card {
+        padding: 22px;
+    }
+
+    .detail-card h2 {
+        font-size: 21px;
+    }
+}
