@@ -1,137 +1,397 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>International School | Admin Panel</title>
-  <link rel="stylesheet" href="admin.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>International School</title>
+
+    <!-- COMMON CSS -->
+    <link rel="stylesheet" href="include/common.css">
+
+    <!-- HOME PAGE CSS -->
+    <link rel="stylesheet" href="CSS/index.css">
 </head>
+
 <body>
-  <section id="loginScreen" class="login-screen">
-    <form id="loginForm" class="login-card">
-      <div class="brand-mark">IS</div>
-      <p class="eyebrow">INTERNATIONAL SCHOOL</p>
-      <h1>Admin Portal</h1>
-      <p class="muted">Sign in to manage your school website.</p>
-      <label for="username">Username</label>
-      <input id="username" autocomplete="username" required placeholder="Enter username">
-      <label for="password">Password</label>
-      <input id="password" type="password" autocomplete="current-password" required placeholder="Enter password">
-      <button class="primary full" type="submit">Sign in</button>
-      <p id="loginError" class="error" aria-live="polite"></p>
-      <small>Demo login: <b>admin</b> / <b>admin123</b></small>
-    </form>
-  </section>
 
-  <div id="app" class="app hidden">
-    <aside class="sidebar" id="sidebar">
-      <div class="side-brand"><div class="brand-mark small">IS</div><div><b>International</b><small>School Admin</small></div></div>
-      <nav>
-        <button class="nav-link active" data-view="dashboard"><span>▦</span> Dashboard</button>
-        <button class="nav-link" data-view="events"><span>◷</span> Events</button>
-        <button class="nav-link" data-view="notices"><span>▤</span> Notices</button>
-        <button class="nav-link" data-view="gallery"><span>▧</span> Gallery</button>
-        <button class="nav-link" data-view="admissions"><span>♙</span> Admissions</button>
-        <button class="nav-link" data-view="messages"><span>✉</span> Contact Messages</button>
-        <button class="nav-link" data-view="settings"><span>⚙</span> Website Settings</button>
-      </nav>
-      <div class="sidebar-bottom"><span class="online-dot"></span> Admin workspace <button id="logoutBtn" class="logout">Log out ↗</button></div>
-    </aside>
+<!-- ================= HEADER ================= -->
 
-    <main class="main">
-      <header class="topbar">
-        <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button>
-        <div><p class="eyebrow">SCHOOL WEBSITE MANAGEMENT</p><h2 id="pageTitle">Dashboard</h2></div>
-        <div class="admin-chip"><div class="avatar">A</div><div><b>Administrator</b><small>Website Admin</small></div></div>
-      </header>
+<header>
+    <div class="logo">
+        <img src="images/logo.png" alt="School Logo">
+        <h2>International School</h2>
+    </div>
 
-      <section id="dashboardView" class="view">
-        <div class="welcome"><div><p class="eyebrow">OVERVIEW</p><h1>Welcome back, Admin 👋</h1><p>Here’s what’s happening on your school website.</p></div><span id="todayDate"></span></div>
-        <div class="stats-grid">
-          <article class="stat-card"><span class="stat-icon blue">◷</span><p>Total Events</p><strong id="eventCount">0</strong><small>Published and upcoming</small></article>
-          <article class="stat-card"><span class="stat-icon orange">▤</span><p>Active Notices</p><strong id="noticeCount">0</strong><small>School announcements</small></article>
-          <article class="stat-card"><span class="stat-icon green">▧</span><p>Gallery Items</p><strong id="galleryCount">0</strong><small>Photos and memories</small></article>
-          <article class="stat-card"><span class="stat-icon purple">✉</span><p>New Messages</p><strong id="messageCount">0</strong><small>Contact enquiries</small></article>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="event.html">Event</a>
+        <a href="admission.html" class="nav-btn">Admission</a>
+        <a href="notices.html">Notices</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-image">
+        <img src="images/hero section.jpg" alt="School Student">
+    </div>
+
+    <div class="hero-content">
+
+        <h5>WELCOME TO OUR SCHOOL</h5>
+
+        <h1>International<br>School</h1>
+
+        <p>
+            Learn Today, Lead Tomorrow.
+            Building a brighter future through
+            quality education, creativity and knowledge.
+        </p>
+
+        <a href="about.html" class="learn-btn">
+            Learn More ❯
+        </a>
+
+    </div>
+
+    <div class="hero-buttons">
+
+        <a href="#teachers" class="red-btn">
+            Our Teachers ❯
+        </a>
+
+        <a href="#academics" class="yellow-btn">
+            All Classes ❯
+        </a>
+
+        <a href="contact.html" class="white-btn">
+            Contact Us ❯
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WELCOME SECTION ================= -->
+
+<section class="welcome">
+
+    <h2>Welcome to International School</h2>
+
+    <p>
+        We provide quality education and create a positive
+        learning environment where every student can learn,
+        grow and achieve success.
+    </p>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about-section" id="about">
+
+    <div class="about-image">
+        <img src="images/school.jpg" alt="Our School">
+    </div>
+
+    <div class="about-text">
+
+        <h5>ABOUT OUR SCHOOL</h5>
+
+        <h2>Education for a Better Future</h2>
+
+        <p>
+            International School is committed to providing
+            quality education and developing students'
+            knowledge, skills and confidence.
+        </p>
+
+        <p>
+            Our goal is to create responsible, creative
+            and successful individuals through learning
+            and practical activities.
+        </p>
+
+        <a href="about.html" class="about-btn">
+            Read More
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ACADEMICS SECTION ================= -->
+
+<section class="academics" id="academics">
+
+    <h5>OUR ACADEMICS</h5>
+
+    <h2>Explore Our Classes</h2>
+
+    <p class="section-description">
+        We provide learning opportunities for every stage
+        of a student's educational journey.
+    </p>
+
+    <div class="academic-container">
+
+        <div class="academic-card">
+
+            <img src="images/primary.jpg" alt="Primary School">
+
+            <div class="card-content">
+                <h3>Primary School</h3>
+                <p>Classes 1st - 5th</p>
+                <a href="about.html">Read More ❯</a>
+            </div>
+
         </div>
-        <div class="dashboard-grid">
-          <article class="panel"><div class="panel-heading"><div><h3>Upcoming Events</h3><p>Recently added school activities</p></div><button class="text-btn" data-go="events">Manage events →</button></div><div id="dashboardEvents" class="compact-list"></div></article>
-          <article class="panel quick-panel"><h3>Quick Actions</h3><p>Common website tasks</p><button class="quick-action" data-go="events"><span>＋</span><div><b>Add a new event</b><small>Create a school activity</small></div><i>→</i></button><button class="quick-action" data-go="notices"><span>＋</span><div><b>Publish a notice</b><small>Share an announcement</small></div><i>→</i></button><button class="quick-action" data-go="gallery"><span>＋</span><div><b>Update gallery</b><small>Add a photo to the gallery</small></div><i>→</i></button></article>
+
+
+        <div class="academic-card">
+
+            <img src="images/middle.jpg" alt="Middle School">
+
+            <div class="card-content">
+                <h3>Middle School</h3>
+                <p>Classes 6th - 8th</p>
+                <a href="about.html">Read More ❯</a>
+            </div>
+
         </div>
-        <p class="storage-note">Demo mode: records are saved in this browser using local storage. Connect a backend/database before using this panel for a live school website.</p>
-      </section>
 
-      <section id="eventsView" class="view hidden">
-        <div class="section-intro"><div><h1>Manage Events</h1><p>Add, edit, publish or remove school events.</p></div><button class="primary" id="addEventBtn">＋ Add Event</button></div>
-        <div class="toolbar"><input id="eventSearch" placeholder="Search events..." aria-label="Search events"><select id="eventFilter"><option value="all">All events</option><option value="Published">Published</option><option value="Draft">Draft</option></select></div>
-        <div id="eventsList" class="record-list"></div>
-      </section>
 
-      <section id="noticesView" class="view hidden">
-        <div class="section-intro"><div><h1>Notice Board</h1><p>Publish important announcements for students and parents.</p></div><button class="primary" id="addNoticeBtn">＋ Add Notice</button></div>
-        <div id="noticesList" class="record-list"></div>
-      </section>
+        <div class="academic-card">
 
-      <section id="galleryView" class="view hidden">
-        <div class="section-intro"><div><h1>School Gallery</h1><p>Manage photos displayed in the school website gallery.</p></div><button class="primary" id="addGalleryBtn">＋ Add Photo</button></div>
-        <div id="galleryList" class="gallery-grid"></div>
-      </section>
+            <img src="images/secondary.jpg" alt="Secondary School">
 
-      <section id="admissionsView" class="view hidden">
-        <div class="section-intro"><div><h1>Admission Enquiries</h1><p>Review and update prospective student enquiries.</p></div></div>
-        <div class="toolbar"><input id="admissionSearch" placeholder="Search student or parent..."></div>
-        <div id="admissionsList" class="record-list"></div>
-        <p class="storage-note">Connect your public admission form to a secure backend/API to receive real submissions here.</p>
-      </section>
+            <div class="card-content">
+                <h3>Secondary School</h3>
+                <p>Classes 9th - 10th</p>
+                <a href="about.html">Read More ❯</a>
+            </div>
 
-      <section id="messagesView" class="view hidden">
-        <div class="section-intro"><div><h1>Contact Messages</h1><p>View and manage messages submitted through Contact Us.</p></div></div>
-        <div id="messagesList" class="record-list"></div>
-      </section>
+        </div>
 
-      <section id="settingsView" class="view hidden">
-        <div class="section-intro"><div><h1>Website Settings</h1><p>Update basic school information shown across your website.</p></div></div>
-        <form id="settingsForm" class="panel settings-form">
-          <div class="form-grid">
-            <div class="field"><label>School name</label><input name="schoolName" required></div>
-            <div class="field"><label>Contact email</label><input name="email" type="email"></div>
-            <div class="field"><label>Phone number</label><input name="phone"></div>
-            <div class="field"><label>School address</label><input name="address"></div>
-            <div class="field full-span"><label>Homepage tagline</label><textarea name="tagline" rows="3"></textarea></div>
-          </div>
-          <button class="primary" type="submit">Save Settings</button><span id="settingsSaved" class="success"></span>
-        </form>
-        <article class="panel danger-zone"><h3>Demo data</h3><p>Clear the sample events, notices and gallery items saved in this browser.</p><button id="resetBtn" class="danger">Reset demo content</button></article>
-      </section>
-    </main>
-  </div>
+    </div>
 
-  <dialog id="recordDialog" class="modal">
-    <form id="recordForm" method="dialog">
-      <div class="modal-heading"><div><p class="eyebrow" id="modalEyebrow">CONTENT</p><h2 id="modalTitle">Add Event</h2></div><button type="button" class="close-btn" id="closeModal">×</button></div>
-      <input type="hidden" id="recordId">
-      <div id="eventFields" class="form-grid">
-        <div class="field full-span"><label for="recordTitle">Event title *</label><input id="recordTitle" required maxlength="100"></div>
-        <div class="field"><label for="recordDate">Date *</label><input id="recordDate" type="date" required></div>
-        <div class="field"><label for="recordTime">Time</label><input id="recordTime" type="time"></div>
-        <div class="field"><label for="recordLocation">Location</label><input id="recordLocation" placeholder="School auditorium"></div>
-        <div class="field"><label for="recordStatus">Status</label><select id="recordStatus"><option>Published</option><option>Draft</option></select></div>
-        <div class="field full-span"><label for="recordDescription">Description</label><textarea id="recordDescription" rows="4"></textarea></div>
-      </div>
-      <div id="noticeFields" class="form-grid hidden">
-        <div class="field full-span"><label for="noticeTitle">Notice title *</label><input id="noticeTitle" maxlength="100"></div>
-        <div class="field"><label for="noticeDate">Date *</label><input id="noticeDate" type="date"></div>
-        <div class="field"><label for="noticeStatus">Status</label><select id="noticeStatus"><option>Published</option><option>Draft</option></select></div>
-        <div class="field full-span"><label for="noticeBody">Notice details *</label><textarea id="noticeBody" rows="5"></textarea></div>
-      </div>
-      <div id="galleryFields" class="form-grid hidden">
-        <div class="field full-span"><label for="photoTitle">Photo title *</label><input id="photoTitle" maxlength="100"></div>
-        <div class="field full-span"><label for="photoUrl">Image URL *</label><input id="photoUrl" type="url" placeholder="https://example.com/photo.jpg"><small>Use an image URL. For local images, use a relative path such as images/gallery/photo.jpg.</small></div>
-        <div class="field full-span"><label for="photoCategory">Category</label><select id="photoCategory"><option>Campus</option><option>Events</option><option>Sports</option><option>Activities</option></select></div>
-      </div>
-      <div class="modal-actions"><button type="button" class="secondary" id="cancelModal">Cancel</button><button type="submit" class="primary">Save</button></div>
-    </form>
-  </dialog>
-  <div id="toast" class="toast" role="status"></div>
-  <script src="admin.js"></script>
+</section>
+
+
+<!-- ================= FACILITIES SECTION ================= -->
+
+<section class="facilities">
+
+    <h5>OUR FACILITIES</h5>
+
+    <h2>What We Provide</h2>
+
+    <div class="facility-container">
+
+        <div class="facility-card">
+
+            <div class="facility-icon">📚</div>
+
+            <h3>Library</h3>
+
+            <p>
+                A place for reading, learning and gaining knowledge.
+            </p>
+
+        </div>
+
+
+        <div class="facility-card">
+
+            <div class="facility-icon">💻</div>
+
+            <h3>Computer Lab</h3>
+
+            <p>
+                Modern computer facilities for practical learning.
+            </p>
+
+        </div>
+
+
+        <div class="facility-card">
+
+            <div class="facility-icon">⚽</div>
+
+            <h3>Sports</h3>
+
+            <p>
+                Sports activities for fitness and teamwork.
+            </p>
+
+        </div>
+
+
+        <div class="facility-card">
+
+            <div class="facility-icon">🔬</div>
+
+            <h3>Science Lab</h3>
+
+            <p>
+                Practical experiments for better understanding.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TEACHERS SECTION ================= -->
+
+<section class="teachers" id="teachers">
+
+    <h5>OUR TEACHERS</h5>
+
+    <h2>Meet Our Teachers</h2>
+
+    <div class="teacher-container">
+
+        <div class="teacher-card">
+
+            <img src="images/teacher.jpg" alt="Our Teacher">
+
+            <h3>Experienced Teachers</h3>
+
+            <p>
+                Guiding students towards success.
+            </p>
+
+        </div>
+
+
+        <div class="teacher-card">
+
+            <img src="images/classroom.jpg" alt="Classroom">
+
+            <h3>Friendly Learning</h3>
+
+            <p>
+                Creating a positive learning environment.
+            </p>
+
+        </div>
+
+
+        <div class="teacher-card">
+
+            <img src="images/teacher & student.jpg"
+                 alt="Teacher and Student">
+
+            <h3>Knowledge and Skills</h3>
+
+            <p>
+                Encouraging students to explore and learn.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ADMISSION SECTION ================= -->
+
+<section class="admission">
+
+    <h2>Admissions Are Open!</h2>
+
+    <p>
+        Give your child the opportunity to learn,
+        grow and build a bright future.
+    </p>
+
+    <a href="admission.html">
+        Apply for Admission ❯
+    </a>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div class="footer-box">
+
+            <h2>International School</h2>
+
+            <p>
+                Learn Today, Lead Tomorrow.
+            </p>
+
+            <p>
+                Building a brighter future through
+                quality education and knowledge.
+            </p>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="gallery.html">Gallery</a>
+
+            <a href="event.html">Events</a>
+
+            <a href="notices.html">Notices</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Contact Information</h3>
+
+            <p>Email: internationalschool@gmail.com</p>
+
+            <p>Phone: +91 9876543210</p>
+
+            <p>Location: Maharashtra, India</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        <p>
+            © 2027 International School. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
 </body>
 </html>
